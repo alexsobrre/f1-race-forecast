@@ -401,19 +401,41 @@ season,round,raceName,raceDate,circuitId,driverId,givenName,familyName,construct
 2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,leclerc,Charles,Leclerc,ferrari,Ferrari,4,3,Finished,12.0,71
 2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,norris,Lando,Norris,mclaren,McLaren,5,6,Finished,10.0,71
 2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,russell,George,Russell,mercedes,Mercedes,6,2,Finished,8.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,piastri,Oscar,Piastri,mclaren,McLaren,7,12,Finished,6.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,colapinto,Franco,Colapinto,alpine,Alpine F1 Team,8,11,Finished,4.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,lawson,Liam,Lawson,rb,RB F1 Team,9,22,Finished,2.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,gasly,Pierre,Gasly,alpine,Alpine F1 Team,10,9,Finished,1.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,bortoleto,Gabriel,Bortoleto,audi,Audi,11,13,Finished,0.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,hadjar,Isack,Hadjar,red_bull,Red Bull,12,7,Finished,0.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,ryo_hirakawa,Ryo,Hirakawa,haas,Haas F1 Team,13,18,Finished,0.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,albon,Alexander,Albon,williams,Williams,14,16,Finished,0.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,sainz,Carlos,Sainz,williams,Williams,15,15,Finished,0.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,hulkenberg,Nico,Hülkenberg,audi,Audi,16,10,Finished,0.0,71
-2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,perez,Sergio,Pérez,cadillac,Cadillac F1 Team,17,20,Finished,0.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,lawson,Liam,Lawson,rb,RB F1 Team,7,22,Finished,6.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,bortoleto,Gabriel,Bortoleto,audi,Audi,8,13,Finished,4.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,hadjar,Isack,Hadjar,red_bull,Red Bull,9,7,Finished,2.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,ryo_hirakawa,Ryo,Hirakawa,haas,Haas F1 Team,10,18,Finished,1.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,albon,Alexander,Albon,williams,Williams,11,16,Finished,0.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,sainz,Carlos,Sainz,williams,Williams,12,15,Finished,0.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,piastri,Oscar,Piastri,mclaren,McLaren,13,12,Finished,0.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,hulkenberg,Nico,Hülkenberg,audi,Audi,14,10,Finished,0.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,colapinto,Franco,Colapinto,alpine,Alpine F1 Team,15,11,Finished,0.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,perez,Sergio,Pérez,cadillac,Cadillac F1 Team,16,20,Finished,0.0,71
+2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,gasly,Pierre,Gasly,alpine,Alpine F1 Team,17,9,Finished,0.0,71
 2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,arvid_lindblad,Arvid,Lindblad,rb,RB F1 Team,18,8,Retired,0.0,58
 2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,bearman,Oliver,Bearman,haas,Haas F1 Team,19,14,Retired,0.0,47
 2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,bottas,Valtteri,Bottas,cadillac,Cadillac F1 Team,20,21,Retired,0.0,42
 2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,stroll,Lance,Stroll,aston_martin,Aston Martin,21,19,Retired,0.0,5
 2026,19,Mexico City Grand Prix,2026-11-01,rodriguez,alonso,Fernando,Alonso,aston_martin,Aston Martin,22,17,Retired,0.0,5
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,norris,Lando,Norris,mclaren,McLaren,1,1,Finished,25.0,71
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,max_verstappen,Max,Verstappen,red_bull,Red Bull,2,21,Finished,18.0,71
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,hadjar,Isack,Hadjar,red_bull,Red Bull,3,5,Finished,15.0,71
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,russell,George,Russell,mercedes,Mercedes,4,7,Finished,12.0,71
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,antonelli,Andrea Kimi,Antonelli,mercedes,Mercedes,5,2,Finished,10.0,71
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,piastri,Oscar,Piastri,mclaren,McLaren,6,10,Finished,8.0,71
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,lawson,Liam,Lawson,rb,RB F1 Team,7,3,Finished,6.0,71
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,leclerc,Charles,Leclerc,ferrari,Ferrari,8,14,Finished,4.0,71
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,hamilton,Lewis,Hamilton,ferrari,Ferrari,9,20,Lapped,2.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,hulkenberg,Nico,Hülkenberg,audi,Audi,10,4,Lapped,1.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,arvid_lindblad,Arvid,Lindblad,rb,RB F1 Team,11,18,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,alonso,Fernando,Alonso,aston_martin,Aston Martin,12,8,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,colapinto,Franco,Colapinto,alpine,Alpine F1 Team,13,13,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,gasly,Pierre,Gasly,alpine,Alpine F1 Team,14,15,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,albon,Alexander,Albon,williams,Williams,15,9,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,bortoleto,Gabriel,Bortoleto,audi,Audi,16,19,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,bearman,Oliver,Bearman,haas,Haas F1 Team,17,6,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,perez,Sergio,Pérez,cadillac,Cadillac F1 Team,18,22,Lapped,0.0,69
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,sainz,Carlos,Sainz,williams,Williams,19,12,Lapped,0.0,69
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,rafael_camara,Rafael,Camara,haas,Haas F1 Team,20,11,Lapped,0.0,69
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,stroll,Lance,Stroll,aston_martin,Aston Martin,21,16,Retired,0.0,30
+2026,20,Brazilian Grand Prix,2026-11-08,interlagos,bottas,Valtteri,Bottas,cadillac,Cadillac F1 Team,22,17,Did not start,0.0,0

@@ -1,0 +1,10 @@
+{
+  "evaluated_on": "2026-11-10",
+  "forecast_file": "forecasts/2026-11-02_preweekend_podium_forecast.csv",
+  "saved_forecast_sha256": "ab02042abf27d598cf9fc24b335ee98ebd9fb2b0323ab4d995efb0386247791f",
+  "forecast_unchanged": true,
+  "actual_race_date": "2026-11-08",
+  "status": "Preserved pre-race forecast; no retrospective refit for scoring",
+  "method": "Unchanged random forest selected using 2024; next forecast refits through Brazil",
+  "source": "FastF1 Ergast interface / Jolpica-F1"
+}

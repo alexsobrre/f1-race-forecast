@@ -17,7 +17,7 @@ def score(forecast,actual,label):
     joined=joined.sort_values(['podium_probability','driver'],ascending=[False,True])
     joined.to_csv(ROOT/f'reports/{label}_driver_evaluation.csv',index=False)
     return {'edition':label,'race':forecast.race.iloc[0],'race_date':str(forecast.race_date.iloc[0]),
-        'forecast_status':'Preserved pre-race forecast' if label=='cota_2026' else 'Retrospective reconstruction created 2026-11-02',
+        'forecast_status':'Retrospective reconstruction created 2026-11-02' if 'reconstructed' in label else 'Preserved pre-race forecast',
         'predicted_podium_shortlist':'; '.join(joined.head(3).driver),
         'actual_podium':'; '.join(actual.sort_values('position').head(3).apply(lambda x:x.givenName+' '+x.familyName,axis=1)),
         'podium_hits_of_3':int(joined.head(3).actual_podium.sum()),'brier':float(joined.loc[scored,'squared_probability_error'].mean()),
@@ -50,7 +50,11 @@ def run(data):
     retro['forecast_as_of']='2026-10-26';retro['created_on']='2026-11-02'
     retro['forecast_status']='retrospective reconstruction; not issued before race'
     retro['race']=target.raceName;retro['race_date']='2026-11-01'
-    retro.to_csv(ROOT/'forecasts/2026-11-02_reconstructed_2026-11-01_mexico.csv',index=False)
+    retro_path=ROOT/'forecasts/2026-11-02_reconstructed_2026-11-01_mexico.csv'
+    if retro_path.exists():
+        retro=pd.read_csv(retro_path)  # Preserve the previously saved reconstruction.
+    else:
+        retro.to_csv(retro_path,index=False)
     result=pd.DataFrame([score(saved,cota,'cota_2026'),score(retro,mexico,'mexico_2026_reconstructed')])
     result.to_csv(ROOT/'reports/recent_race_evaluation.csv',index=False)
     (ROOT/'reports/forecast_audit_2026-11-02.json').write_text(json.dumps({'created_on':'2026-11-02','original_cota_forecast_sha256':before,'mexico_information_cutoff':'2026-10-26','mexico_latest_training_race':'2026-10-25','method':'Original random forest selected on 2024, unchanged settings; latest previous race roster','limitation':'Current revised snapshots; historical reconstruction is not a contemporaneously issued forecast; no current-weekend practice, qualifying, sprint or weather'},indent=2))
