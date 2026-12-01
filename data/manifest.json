@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-11-10",
-  "retrieved_at_utc": "2026-11-10T21:13:44.626782+00:00",
+  "as_of": "2026-12-01",
+  "retrieved_at_utc": "2026-12-01T18:37:39.117737+00:00",
   "fastf1_version": "3.8.3",
-  "rows": 3898,
-  "races": 193,
-  "latest_race": "Brazilian Grand Prix",
-  "latest_date": "2026-11-08",
-  "next_race": "Las Vegas Grand Prix",
-  "next_date": "2026-11-22",
+  "rows": 3942,
+  "races": 195,
+  "latest_race": "Qatar Grand Prix",
+  "latest_date": "2026-11-29",
+  "next_race": "Abu Dhabi Grand Prix",
+  "next_date": "2026-12-06",
   "endpoint": "FastF1 Ergast interface / api.jolpi.ca",
   "roster_assumption": "Latest completed race entrants carried forward; provisional."
 }

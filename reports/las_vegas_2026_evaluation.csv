@@ -1,0 +1,2 @@
+edition,race,race_date,forecast_status,predicted_podium_shortlist,actual_podium,podium_hits_of_3,brier,brier_scope,unforecast_entrants,forecast_nonstarters,scored_drivers,recent_form_brier,team_form_brier
+las_vegas_2026,Las Vegas Grand Prix,2026-11-22,Preserved pre-race forecast,Max Verstappen; Andrea Kimi Antonelli; Charles Leclerc,Max Verstappen; Lando Norris; Oscar Piastri,1,0.0926286345401759,Forecast roster only; nonstarters scored as no podium; unforecast entrants excluded explicitly,,,22,0.10454008801116244,0.11880165289256203

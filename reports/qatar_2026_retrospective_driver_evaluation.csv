@@ -1,0 +1,111 @@
+race_id,season,raceDate,driver,model,actual_podium,p_podium,evaluation_status
+2026-22,2026,2026-11-29,Andrea Kimi Antonelli,Field prevalence,1,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,George Russell,Field prevalence,1,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oscar Piastri,Field prevalence,1,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Max Verstappen,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lando Norris,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lewis Hamilton,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Charles Leclerc,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Isack Hadjar,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Liam Lawson,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Gabriel Bortoleto,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oliver Bearman,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Nico Hülkenberg,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Franco Colapinto,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Pierre Gasly,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Carlos Sainz,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Rafael Camara,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Alexander Albon,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Sergio Pérez,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Valtteri Bottas,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Fernando Alonso,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lance Stroll,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Arvid Lindblad,Field prevalence,0,0.1363636363636363,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Andrea Kimi Antonelli,Recent podium form,1,0.4675324675324675,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,George Russell,Recent podium form,1,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oscar Piastri,Recent podium form,1,0.1818181818181818,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Max Verstappen,Recent podium form,0,0.7532467532467532,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lando Norris,Recent podium form,0,0.3246753246753246,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lewis Hamilton,Recent podium form,0,0.1818181818181818,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Charles Leclerc,Recent podium form,0,0.3246753246753246,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Isack Hadjar,Recent podium form,0,0.1818181818181818,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Liam Lawson,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Gabriel Bortoleto,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oliver Bearman,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Nico Hülkenberg,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Franco Colapinto,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Pierre Gasly,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Carlos Sainz,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Rafael Camara,Recent podium form,0,0.0681818181818181,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Alexander Albon,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Sergio Pérez,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Valtteri Bottas,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Fernando Alonso,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lance Stroll,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Arvid Lindblad,Recent podium form,0,0.0389610389610389,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Andrea Kimi Antonelli,Team podium form,1,0.2727272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,George Russell,Team podium form,1,0.2727272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oscar Piastri,Team podium form,1,0.2727272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Max Verstappen,Team podium form,0,0.5227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lando Norris,Team podium form,0,0.2727272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lewis Hamilton,Team podium form,0,0.2727272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Charles Leclerc,Team podium form,0,0.2727272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Isack Hadjar,Team podium form,0,0.5227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Liam Lawson,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Gabriel Bortoleto,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oliver Bearman,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Nico Hülkenberg,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Franco Colapinto,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Pierre Gasly,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Carlos Sainz,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Rafael Camara,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Alexander Albon,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Sergio Pérez,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Valtteri Bottas,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Fernando Alonso,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lance Stroll,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Arvid Lindblad,Team podium form,0,0.0227272727272727,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Andrea Kimi Antonelli,Logistic regression,1,0.6901471824472613,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,George Russell,Logistic regression,1,0.3509126420424353,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oscar Piastri,Logistic regression,1,0.1764392664156788,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Max Verstappen,Logistic regression,0,0.5374047041004527,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lando Norris,Logistic regression,0,0.4669075742209443,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lewis Hamilton,Logistic regression,0,0.2686282884997585,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Charles Leclerc,Logistic regression,0,0.3330650289347805,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Isack Hadjar,Logistic regression,0,0.1437356279862088,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Liam Lawson,Logistic regression,0,0.029005443487932,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Gabriel Bortoleto,Logistic regression,0,0.0117342137409525,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oliver Bearman,Logistic regression,0,0.0089971576606515,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Nico Hülkenberg,Logistic regression,0,0.0276466189931333,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Franco Colapinto,Logistic regression,0,0.0132300701044404,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Pierre Gasly,Logistic regression,0,0.0308725140042178,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Carlos Sainz,Logistic regression,0,0.0081942915893843,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Rafael Camara,Logistic regression,0,0.0007263055754082,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Alexander Albon,Logistic regression,0,0.0093219943003033,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Sergio Pérez,Logistic regression,0,0.0020031931293806,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Valtteri Bottas,Logistic regression,0,0.0016723788400417,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Fernando Alonso,Logistic regression,0,0.0069654928197413,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lance Stroll,Logistic regression,0,0.0016949541785237,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Arvid Lindblad,Logistic regression,0,0.0492345772679412,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Andrea Kimi Antonelli,Random forest,1,0.5003455821515818,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,George Russell,Random forest,1,0.3668190223924975,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oscar Piastri,Random forest,1,0.3003617281101949,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Max Verstappen,Random forest,0,0.7955163182260067,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lando Norris,Random forest,0,0.331116865034619,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lewis Hamilton,Random forest,0,0.328118930546351,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Charles Leclerc,Random forest,0,0.3835113946342104,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Isack Hadjar,Random forest,0,0.2639526726253793,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Liam Lawson,Random forest,0,0.0369390734811522,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Gabriel Bortoleto,Random forest,0,0.0104292465726195,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Oliver Bearman,Random forest,0,0.0102812190724332,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Nico Hülkenberg,Random forest,0,0.0364137379247959,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Franco Colapinto,Random forest,0,0.0116771424912921,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Pierre Gasly,Random forest,0,0.0316877123909078,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Carlos Sainz,Random forest,0,0.0098791088143707,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Rafael Camara,Random forest,0,0.0069542399091149,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Alexander Albon,Random forest,0,0.0097966419423988,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Sergio Pérez,Random forest,0,0.0053406013967328,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Valtteri Bottas,Random forest,0,0.0048441722339238,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Fernando Alonso,Random forest,0,0.0162717196597154,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Lance Stroll,Random forest,0,0.0045767638432754,Retrospective rolling backtest; no saved pre-race Qatar edition
+2026-22,2026,2026-11-29,Arvid Lindblad,Random forest,0,0.0232403504607081,Retrospective rolling backtest; no saved pre-race Qatar edition

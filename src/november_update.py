@@ -6,7 +6,7 @@ from recent_races import score
 ROOT=Path(__file__).resolve().parents[1]
 def evaluate_brazil(data):
     target=ROOT/'forecasts/2026-11-02_preweekend_podium_forecast.csv'
-    expected=json.loads((ROOT/'backups/2026-11-10-before-refresh/forecast_sha256.json').read_text())[target.name]
+    expected=json.loads((ROOT/'forecasts/integrity_manifest.json').read_text())['sha256'][target.name]
     assert hashlib.sha256(target.read_bytes()).hexdigest()==expected
     saved=pd.read_csv(target)
     actual=data[(data.season==2026)&data.raceDate.eq('2026-11-08')].copy()

@@ -16,7 +16,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import brier_score_loss, log_loss, average_precision_score, roc_auc_score
 
 ROOT = Path(__file__).resolve().parents[1]
-AS_OF = os.environ.get('F1_AS_OF', '2026-11-10')
+AS_OF = os.environ.get('F1_AS_OF', '2026-12-01')
 SEED = 42
 FEATURES = ['driver_finish5', 'driver_grid5', 'driver_podium5', 'driver_completion5',
             'team_finish10', 'team_podium10', 'season_podium', 'circuit_finish3',

@@ -8,7 +8,7 @@ The last race gives fans an instinct about who looks strong. This project tests 
 
 **Finding:** in the primary 2025 evaluation, Random forest averaged **1.96 correct podium picks out of three**, versus **1.71** for a recent-driver-form rule. Its Brier probability error was **0.075**, versus **0.083**—approximately **10.5% lower**. Paired race-bootstrap intervals supported lower probability error against both form baselines in this sample. This is evidence from a retrospective backtest, not a guarantee of future performance.
 
-**November 10 update:** the saved Brazil forecast is scored in section 10. The latest prospective forecast is Las Vegas on November 21 local time.
+**December 1 update:** Qatar is the latest result; section 11 scores the saved Las Vegas forecast and distinguishes Qatar’s retrospective evaluation. The new forecast is Abu Dhabi on December 6.
 
 ## 1. Define a forecast that can be tested
 
@@ -18,9 +18,9 @@ The first edition forecasts before the race weekend. Each driver receives a podi
 
 ## 2. Collect and inspect historical races
 
-FastF1's Ergast interface retrieves race results from Jolpica-F1. This snapshot contains **3,898 driver-race rows across 193 races**, from 2018 through completed 2026 events. Sprint outcomes are excluded. The target is official classified position 1–3, including the source's treatment of non-finishers.
+FastF1's Ergast interface retrieves race results from Jolpica-F1. This snapshot contains **3,942 driver-race rows across 195 races**, from 2018 through completed 2026 events. Sprint outcomes are excluded. The target is official classified position 1–3, including the source's treatment of non-finishers.
 
-Pagination is handled explicitly, duplicate driver-race keys are checked, and every race must contain three podium finishers. Raw season snapshots and a provenance manifest support reproducibility. The most recent downloaded race is **Brazilian Grand Prix on 2026-11-08**; the next API race date is **Las Vegas Grand Prix on 2026-11-22 (UTC; November 21 local)**. The cutoff is **2026-11-10**.
+Pagination is handled explicitly, duplicate driver-race keys are checked, and every race must contain three podium finishers. Raw season snapshots and a provenance manifest support reproducibility. The most recent downloaded race is **Qatar Grand Prix on 2026-11-29**; the next scheduled race is **Abu Dhabi Grand Prix on 2026-12-06**. The cutoff is **2026-12-01**.
 
 **Why this helps:** a forecast built on an incomplete or stale race table is unreliable before modeling begins. The pipeline refuses to produce a forecast if results for the latest scheduled completed race are missing.
 
@@ -78,27 +78,25 @@ Calibration compares predicted probabilities with observed podium frequencies in
 
 A frozen-fit permutation diagnostic trains through 2024 and evaluates 2025. Current-season podium frequency and previous starting-grid performance have the largest individual effects in that diagnostic. Correlated features share information; this is predictive contribution, not causal explanation. The notebook also displays races with the fewest correct picks, with actual podiums beside forecasts.
 
-In **20 completed 2026 races**, random forest averages **1.60 correct picks** and Brier **0.082**, versus **1.55** picks and **0.085** for recent form. Exact-set rate: **0.0%**. This is retrospective rolling evaluation, separate from the saved-edition scoring.
+In **22 completed 2026 races**, random forest averages **1.55 correct picks** and Brier **0.083**, versus **1.50** and **0.088** for recent form. Exact-set rate: **0.0%**. These are rolling retrospective evaluations.
 
 **Interpretation:** historical success does not make the model dependable in every season. Changes in cars, teams, and drivers can weaken older relationships. The 2026 results are a diagnostic, not a reason to choose a different model after seeing the holdout.
 
 ## 8. Forecast the next race with a declared cutoff
 
-**Event: Las Vegas Grand Prix, Saturday November 21, 2026 at 20:00 local / 22:00 America/Chicago. Information cutoff: November 10, 2026.** FastF1/Jolpica stores the race as November 22, corresponding to its 04:00 UTC start; this is the same event, not a schedule discrepancy. [Official timetable](https://www.formula1.com/en/latest/article/formula-1-heineken-las-vegas-grand-prix-2026.1qmWzcBwKK5hkTbYbhVC22).
-
-The latest completed race is Brazil on November 8. The unchanged random forest is refitted to all available completed-race training records from 2019 onward. There are 3,898 driver-race observations across 193 races including 2018 warm-up history. No upcoming practice, qualifying, sprint or weather data are included.
+**Abu Dhabi Grand Prix — December 6, 2026. Information cutoff: December 1, 2026.** The model is refitted using completed races through Qatar on November 29. This snapshot contains **3,942 driver-race observations across 195 races**, including 2018 warm-up history. The random forest settings and the original 2024 model-selection rule remain unchanged.
 
 | Podium-likelihood rank | Driver | Podium probability |
 |---|---|---:|
-| 1 | Max Verstappen | 77.5% |
-| 2 | Andrea Kimi Antonelli | 61.2% |
-| 3 | Charles Leclerc | 42.1% |
-| 4 | Lando Norris | 38.0% |
-| 5 | Isack Hadjar | 37.7% |
+| 1 | Max Verstappen | 65.8% |
+| 2 | Andrea Kimi Antonelli | 57.1% |
+| 3 | George Russell | 44.6% |
+| 4 | Charles Leclerc | 40.6% |
+| 5 | Lando Norris | 36.3% |
 
 ![Next-race forecast](figures/next_race_forecast.png)
 
-These are independent marginal podium probabilities, not finishing-order predictions, and need not sum to three. The provisional roster carries forward Brazil entrants and must be checked before race weekend. [Saved November 10 edition](forecasts/2026-11-10_preweekend_podium_forecast.csv). Earlier forecast files remain preserved.
+These are independent marginal podium probabilities, not exact finishing-order predictions, and need not sum to three. The roster carries forward Qatar entrants provisionally; no upcoming practice, qualifying, sprint or weather information is used. [Saved December 1 forecast](forecasts/2026-12-01_preweekend_podium_forecast.csv). [Official calendar](https://www.formula1.com/en/racing/2026).
 
 ## 9. Score saved forecasts and label retrospective reconstructions
 
@@ -139,13 +137,49 @@ Across **20 completed 2026 races**, the rolling retrospective random forest aver
 
 Audit: [Brazil summary](reports/brazil_2026_evaluation.csv), [driver-level comparison](reports/brazil_2026_driver_evaluation.csv), [integrity audit](reports/forecast_audit_2026-11-10.json), and [all recent scored editions](reports/recent_race_evaluation.csv).
 
+## 11. December 1: Las Vegas forecast scoring and the latest Qatar outcome
+
+FastF1/Jolpica now includes Las Vegas and Qatar. The latest classified Qatar podium is **Andrea Kimi Antonelli; George Russell; Oscar Piastri**, in finishing order. [Official Qatar result](https://www.formula1.com/en/results/2026/races/1301/qatar/race-result).
+
+### Score the preserved Las Vegas forecast
+
+The November 10 forecast shortlisted **Max Verstappen; Andrea Kimi Antonelli; Charles Leclerc**. The actual podium was **Max Verstappen; Lando Norris; Oscar Piastri**, in finishing order. It captured **1 of 3** podium finishers. The forecast file remains unchanged; probabilities were not recomputed to score it. Las Vegas ran November 21 locally and November 22 in UTC, as recorded by the API. [Official Las Vegas result](https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result).
+
+| Saved probability method | Las Vegas Brier error ↓ |
+|---|---:|
+| Random forest | 0.0926 |
+| Recent driver form | 0.1045 |
+| Team form | 0.1188 |
+
+Brier error is the average squared difference between a probability and the 0/1 podium outcome. Lower is better. All three methods use the same **22 forecast-driver roster**. Unforecast actual entrants: **none**. Forecast nonstarters: **none**. When rosters differ, nonstarters receive a no-podium outcome; new entrants retain missing probabilities and are explicitly excluded from the forecast-roster Brier score.
+
+**Interpretation:** a shortlist hit and a probability score answer different questions. This result provides another check of a real saved pre-race artifact, but a small number of races cannot establish stable predictive superiority. Comparing with simple form rules remains essential; settings were not tuned after observing these outcomes.
+
+### Qatar has no saved pre-race forecast
+
+No pre-race Qatar forecast existed in the project. Its rolling historical evaluation is therefore labeled **retrospective**, not a live forecast success. It trains only on earlier race dates and uses the actual historical field as the participant proxy, with current revised source data. The random-forest shortlist was **Max Verstappen; Andrea Kimi Antonelli; Charles Leclerc**, capturing **1 of 3** with Brier **0.1006**.
+
+| Qatar retrospective method | Correct picks / 3 | Brier error ↓ |
+|---|---:|---:|
+| Field prevalence | 1 | 0.1178 |
+| Logistic regression | 1 | 0.0869 |
+| Random forest | 1 | 0.1006 |
+| Recent podium form | 1 | 0.1248 |
+| Team podium form | 1 | 0.1074 |
+
+**Current-season context:** across **22 completed 2026 races**, rolling random forest averages **1.55** correct picks with Brier **0.0830**; recent-driver form averages **1.50** with Brier **0.0879**. These retrospective race-field scores are distinct from scoring saved provisional-roster forecasts.
+
+**Practical outcome:** the next clean prospective test is the preserved December 1 Abu Dhabi edition. Keep the forecast unchanged, score it after the official result, and continue reporting misses and baseline comparisons. This is an analytical forecast, with no claim of guaranteed outcomes or financial returns.
+
+Audit: [Las Vegas summary](reports/las_vegas_2026_evaluation.csv), [Las Vegas driver scoring](reports/las_vegas_2026_driver_evaluation.csv), [Qatar retrospective summary](reports/qatar_2026_retrospective_evaluation.csv), and [December integrity audit](reports/forecast_audit_2026-12-01.json).
+
 ## Conclusion: outcome and theoretical impact
 
 **Historical performance improved podium forecasts beyond simple form rules in the primary evaluation**, under this protocol. The result is strongest for probability error and average podium capture, and weaker for complete-podium prediction. Current-season performance also shows a smaller advantage. The retrospective design and limited number of races make prospective tracking essential.
 
 The theoretical value is a repeatable tool for fans and analysts to compare contenders, communicate uncertainty, and measure forecast quality instead of relying solely on the latest result. It could support richer race previews and explainable performance analysis. This project does not establish financial returns or guaranteed outcomes.
 
-COTA and Brazil now supply scored pre-race artifacts. The next prospective test is the saved Las Vegas edition: score it after the event without changing its original predictions. Repeating that process across races would show whether the backtest advantage survives real use. Future extensions include verified entry lists, a separate post-qualifying model, recency/regulation sensitivity, calibrated probabilities validated chronologically, and a jointly coherent ranking model.
+COTA, Brazil, and Las Vegas now supply scored pre-race artifacts. The next prospective test is the saved Abu Dhabi edition: score it after the event without changing its original predictions. Repeating that process across races would show whether the backtest advantage survives real use. Future extensions include verified entry lists, a separate post-qualifying model, recency/regulation sensitivity, calibrated probabilities validated chronologically, and a jointly coherent ranking model.
 
 ## Reproduce
 

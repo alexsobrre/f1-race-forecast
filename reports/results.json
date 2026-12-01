@@ -1,14 +1,14 @@
 {
   "manifest": {
-    "as_of": "2026-11-10",
-    "retrieved_at_utc": "2026-11-10T21:13:44.626782+00:00",
+    "as_of": "2026-12-01",
+    "retrieved_at_utc": "2026-12-01T18:37:39.117737+00:00",
     "fastf1_version": "3.8.3",
-    "rows": 3898,
-    "races": 193,
-    "latest_race": "Brazilian Grand Prix",
-    "latest_date": "2026-11-08",
-    "next_race": "Las Vegas Grand Prix",
-    "next_date": "2026-11-22",
+    "rows": 3942,
+    "races": 195,
+    "latest_race": "Qatar Grand Prix",
+    "latest_date": "2026-11-29",
+    "next_race": "Abu Dhabi Grand Prix",
+    "next_date": "2026-12-06",
     "endpoint": "FastF1 Ergast interface / api.jolpi.ca",
     "roster_assumption": "Latest completed race entrants carried forward; provisional."
   },
@@ -32,13 +32,13 @@
     "selected": "Random forest",
     "baseline": "Recent podium form",
     "brier_difference": -0.008733937324822175,
-    "ci_low": -0.013725950231025361,
-    "ci_high": -0.003604895392474031
+    "ci_low": -0.013725950231025364,
+    "ci_high": -0.003604895392474032
   },
   "forecast_shortlist": [
     "Max Verstappen",
     "Andrea Kimi Antonelli",
-    "Charles Leclerc"
+    "George Russell"
   ],
   "recent_race_evaluation": [
     {
@@ -88,7 +88,24 @@
       "scored_drivers": 22,
       "recent_form_brier": 0.1045400880111624,
       "team_form_brier": 0.0935491276400367
+    },
+    {
+      "edition": "las_vegas_2026",
+      "race": "Las Vegas Grand Prix",
+      "race_date": "2026-11-22",
+      "forecast_status": "Preserved pre-race forecast",
+      "predicted_podium_shortlist": "Max Verstappen; Andrea Kimi Antonelli; Charles Leclerc",
+      "actual_podium": "Max Verstappen; Lando Norris; Oscar Piastri",
+      "podium_hits_of_3": 1,
+      "brier": 0.0926286345401759,
+      "brier_scope": "Forecast roster only; nonstarters scored as no podium; unforecast entrants excluded explicitly",
+      "unforecast_entrants": "",
+      "forecast_nonstarters": "",
+      "scored_drivers": 22,
+      "recent_form_brier": 0.1045400880111624,
+      "team_form_brier": 0.118801652892562
     }
   ],
-  "forecast_type": "Prospective preweekend Las Vegas edition, created 2026-11-10"
+  "qatar_evaluation_status": "Retrospective; no pre-race artifact",
+  "forecast_type": "Prospective preweekend Abu Dhabi edition, created 2026-12-01"
 }

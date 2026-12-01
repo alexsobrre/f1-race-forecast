@@ -1,0 +1,6 @@
+model,race,race_date,evaluation_status,podium_hits_of_3,brier,predicted_shortlist
+Field prevalence,Qatar Grand Prix,2026-11-29,Retrospective rolling backtest; not an issued forecast,1,0.11776859504132231,Alexander Albon; Andrea Kimi Antonelli; Arvid Lindblad
+Logistic regression,Qatar Grand Prix,2026-11-29,Retrospective rolling backtest; not an issued forecast,1,0.08689657298582963,Andrea Kimi Antonelli; Max Verstappen; Lando Norris
+Random forest,Qatar Grand Prix,2026-11-29,Retrospective rolling backtest; not an issued forecast,1,0.10055137139520899,Max Verstappen; Andrea Kimi Antonelli; Charles Leclerc
+Recent podium form,Qatar Grand Prix,2026-11-29,Retrospective rolling backtest; not an issued forecast,1,0.12478390116377133,Max Verstappen; Andrea Kimi Antonelli; Charles Leclerc
+Team podium form,Qatar Grand Prix,2026-11-29,Retrospective rolling backtest; not an issued forecast,1,0.10743801652892562,Isack Hadjar; Max Verstappen; Andrea Kimi Antonelli

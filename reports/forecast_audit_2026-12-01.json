@@ -1,0 +1,9 @@
+{
+  "evaluated_on": "2026-12-01",
+  "las_vegas_forecast_file": "forecasts/2026-11-10_preweekend_podium_forecast.csv",
+  "sha256": "ebf7b8aaadab50be7e0d23dd1a0a68e5e70996873a70704742d13b8861b7569d",
+  "qatar_status": "No pre-race forecast artifact existed; rolling backtest uses only earlier-race training data",
+  "model_settings": "Unchanged random forest selected on 2024",
+  "next_forecast_training_latest_race": "2026-11-29",
+  "source": "FastF1 Ergast interface / Jolpica"
+}
